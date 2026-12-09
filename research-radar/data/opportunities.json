@@ -1,6 +1,478 @@
 {
   "opportunities": [
     {
+      "title": "本科科研实习（可穿戴感知、具身感知与机器人）",
+      "institution": "福耀科技大学 · 物理智能与认知计算研究中心",
+      "cities": [
+        "福州"
+      ],
+      "track": "hci",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "rolling",
+      "description": "中心长期招收校内外本科生。可选可穿戴系统、具身感知与边缘智能、机器人进化设计三个方向；可穿戴方向研究人体信号采集、设备端处理与数据同步。",
+      "eligibility": "建议连续参与至少6个月。申请需提交简历、成绩单和可投入时间，可直接联系对应方向导师。公告未列实习生论文或特定编程语言要求。",
+      "tags": [
+        "可穿戴交互",
+        "传感器",
+        "本科科研",
+        "远程"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "福耀科技大学 · 中心招募公告",
+        "url": "https://picc-fyust.github.io/join.html",
+        "type": "official"
+      },
+      "application": "https://picc-fyust.github.io/join.html",
+      "workMode": "remote",
+      "workModeEvidence": "中心在科研实习生条款中明确接受外校本科生，并说明可远程参加。",
+      "profileFit": "possible",
+      "matchNote": "Arduino／Mind+ 传感灯光原型最贴近可穿戴方向。可用接线、传感输入、反馈和调试记录展示动手能力；低功耗采集、设备通信及能否持续半年仍需与导师对齐。",
+      "key": "福耀科技大学物理智能与认知计算研究中心:本科科研实习可穿戴感知具身感知与机器人",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "产品体验设计实习生（交互设计、用户调研与 AI 辅助设计）",
+      "institution": "网易游戏（互娱）",
+      "cities": [
+        "杭州"
+      ],
+      "track": "design",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "参与界面改版、交互流程优化和用户调研，维护设计组件，与研发一起检查实现效果，并探索 AI 生图和界面生成的设计流程。",
+      "eligibility": "交互、用户体验、视觉传达等相关专业在读，需熟练使用主流 AI 设计工具。投递需附简历和作品集，每周4–5天，持续4–6个月；有企业端数据产品或智能体设计经验优先。",
+      "tags": [
+        "体验设计",
+        "用户调研",
+        "AIGC",
+        "作品集"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "网易招聘 · 岗位 80255",
+        "url": "https://hr.163.com/job-detail.html?id=80255",
+        "type": "official"
+      },
+      "application": "https://hr.163.com/job-detail.html?id=80255",
+      "workMode": "unknown",
+      "workModeEvidence": "官方岗位列杭州，写明每周出勤天数和实习周期，未说明出勤地点或是否允许远程。",
+      "profileFit": "strong",
+      "matchNote": "展陈观察和用户旅程能说明如何发现问题，AI 辅助网页原型、Midjourney 和 PS 作品可展示改版前后及取舍。投递时需准备完整作品集，并确认能否连续实习4–6个月。",
+      "key": "网易游戏互娱:产品体验设计实习生交互设计用户调研与ai辅助设计",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "大二／大三本科科研（视觉注意与计算机视觉）",
+      "institution": "南京信息工程大学 · 张考课题组",
+      "cities": [
+        "南京"
+      ],
+      "track": "ai",
+      "kind": "lab",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "本科生可参与图像和全景视频的视觉注意力建模、视觉目标检测等研究，跟随课题组做实验，并在组内完成毕业论文或设计。",
+      "eligibility": "拟招3–4名大二或大三本科生，已修课程须全部及格，每两周参加组会。有数学基础和编程实践者优先。公告未写明外校毕设的接收安排。",
+      "tags": [
+        "视觉注意",
+        "全景视频",
+        "本科科研",
+        "南京"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "张考课题组 · 本科生与研究生招募",
+        "url": "https://zhangkao.github.io/research/recruitment/welcome.html",
+        "type": "official"
+      },
+      "application": "https://zhangkao.github.io/research/recruitment/welcome.html",
+      "workMode": "unknown",
+      "workModeEvidence": "公告要求每两周参加组会，未说明线上还是到场。实验室在南京。",
+      "profileFit": "stretch",
+      "matchNote": "数字展陈观察可引出观众看向何处的问题，主要工作仍是数据分析、算法复现和对照实验。除编程、数学基础外，外校学生还需确认能否在组里完成毕设。",
+      "key": "南京信息工程大学张考课题组:大二大三本科科研视觉注意与计算机视觉",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "UX 设计实习生（XC，企业应用与可用性测试）",
+      "institution": "博世中国",
+      "cities": [
+        "苏州"
+      ],
+      "track": "design",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "verify",
+      "description": "参与企业应用的用户研究、界面设计和可用性测试，根据测试反馈迭代交互原型，并将线框图完善为高保真交付稿。",
+      "eligibility": "面向全日制本科或硕士相关专业在读生，需有软件原型经验，会用 Figma、Adobe 套件、Axure 或 Adobe XD；要求英文良好。平台列每周5天、6个月。",
+      "tags": [
+        "用户研究",
+        "可用性测试",
+        "交互原型",
+        "苏州"
+      ],
+      "published": null,
+      "deadline": "2027-02-24",
+      "source": {
+        "name": "实习僧 · 博世中国岗位页",
+        "url": "https://www.shixiseng.com/intern/inn_v6h5uonmyab3?pcm=pc_SearchList",
+        "type": "third-party"
+      },
+      "application": "https://www.shixiseng.com/intern/inn_v6h5uonmyab3?pcm=pc_SearchList",
+      "workMode": "unknown",
+      "workModeEvidence": "公告给出苏州工作地址及每周投入天数，正文未说明必须到场或支持线上协作。",
+      "profileFit": "possible",
+      "matchNote": "展陈调研、AI 辅助网页原型和 Illustrator 可对应研究、原型与视觉交付。需展示从测试反馈到界面迭代的例子，确认英语沟通和每周5天的时间。",
+      "key": "博世中国:ux设计实习生xc企业应用与可用性测试",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "AI 产品经理实习生（智能体产品原型与用户反馈）",
+      "institution": "SpringBrand",
+      "cities": [
+        "上海"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "unknown",
+      "status": "open",
+      "description": "研究用户使用 AI 产品的场景，与研发、设计共同将需求和原型做成可用功能，再根据用户意见、使用数据和留存表现改进产品。",
+      "eligibility": "需能独立分析 AI 产品的用户价值，清楚说明设计决策。校园项目、上线作品或相关实习可作为材料；申请邮件注明学校、开始日期和每周可投入天数。未注明学历下限。",
+      "tags": [
+        "智能体产品",
+        "交互原型",
+        "用户反馈"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "SpringBrand · 官方招聘",
+        "url": "https://springbrand.ai/careers",
+        "type": "official"
+      },
+      "application": "https://springbrand.ai/careers",
+      "workMode": "unknown",
+      "workModeEvidence": "公司官网将这个实习岗单列为上海；职位正文没有明示远程或线下出勤条件。",
+      "profileFit": "possible",
+      "matchNote": "AI 网页原型与数字展陈用户旅程可展示从用户场景到方案的思路。应准备能解释测试反馈和一次功能迭代的案例，确认办公地点与出勤安排。",
+      "key": "springbrand:ai产品经理实习生智能体产品原型与用户反馈",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "产品经理实习生（AI Native／Agent 与企业端原型）",
+      "institution": "兑观科技",
+      "cities": [
+        "上海"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "verify",
+      "description": "协助调研智能体和企业端系统，整理需求、绘制流程和原型，跟进功能测试验收，用 AI 工具辅助竞品研究和产品文档撰写。",
+      "eligibility": "本科及以上在读，交互设计等相关专业优先。需有结构化表达能力，课程项目、原型或流程图可作申请材料。平台列每周5天、6个月；接口与研发协作经验为加分项。",
+      "tags": [
+        "AI 产品",
+        "企业端交互",
+        "竞品调研",
+        "需求分析"
+      ],
+      "published": null,
+      "deadline": "2027-01-31",
+      "source": {
+        "name": "实习僧 · 兑观科技岗位页",
+        "url": "https://www.shixiseng.com/intern/inn_gs4ryskmok7g?pcm=pc_SearchList",
+        "type": "third-party"
+      },
+      "application": "https://www.shixiseng.com/intern/inn_gs4ryskmok7g?pcm=pc_SearchList",
+      "workMode": "unknown",
+      "workModeEvidence": "公告列上海浦东及实习时长，正文未明确是否须现场办公或可远程。",
+      "profileFit": "possible",
+      "matchNote": "用用户旅程和 AI 辅助网页原型说明如何从研究发现拆解需求，也可展示一份验收清单。需补企业端流程案例，确认能否每周5天、持续半年。",
+      "key": "兑观科技:产品经理实习生ainativeagent与企业端原型",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "本科访问科研实习（医学影像与可信 AI，可远程）",
+      "institution": "香港科技大学 · SmartX Lab",
+      "cities": [
+        "香港"
+      ],
+      "track": "ai",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "课题组招收本科和硕士访问实习生，研究医学影像分析及可信人工智能。通过招募页列出的导师邮箱提交申请。",
+      "eligibility": "招募网页写至少3个月，所附招聘说明写至少6个月，投递时应确认最低时长。需提供简历、成绩单和相关材料，网页未给本科实习生单列论文要求。",
+      "tags": [
+        "医学影像",
+        "计算机视觉",
+        "可信 AI",
+        "远程科研"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "香港科技大学 SmartX Lab · Recruitment",
+        "url": "https://smartx.cse.ust.hk/recruitment/",
+        "type": "official"
+      },
+      "application": "https://smartx.cse.ust.hk/recruitment/",
+      "workMode": "remote",
+      "workModeEvidence": "招募正文及附件均明确说明本科和硕士访问实习生可以远程参加。",
+      "profileFit": "stretch",
+      "matchNote": "图像制作与原型设计可说明视觉表达能力，核心研究偏医学影像建模及算法实验，现有作品缺少相应证据；还需与导师核准实习周期。",
+      "key": "香港科技大学smartxlab:本科访问科研实习医学影像与可信ai可远程",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "科研实习生／助理（边缘 AI 与智能体工作流）",
+      "institution": "香港科技大学（广州）· 陈煌栒课题组",
+      "cities": [
+        "广州"
+      ],
+      "track": "ai",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "rolling",
+      "description": "研究智能设备上的高效模型，以及能根据任务、用户和环境调整行为的智能体，需构建真实原型并验证系统表现。",
+      "eligibility": "常年接收线下有薪实习，一般希望持续6个月以上，支持本科毕设。要求有扎实的 Python 或 C/C++ 等编程能力，申请需说明研究兴趣并提交简历、成绩单。",
+      "tags": [
+        "智能体",
+        "嵌入式 AI",
+        "原型验证",
+        "广州"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "陈煌栒课题组 · 官方招募说明",
+        "url": "https://www.chenhuangxun.com/recruitment/",
+        "type": "official"
+      },
+      "application": "https://www.chenhuangxun.com/recruitment/",
+      "workMode": "onsite",
+      "workModeEvidence": "招募将科研实习明确列为线下岗位。公告说明原则上不额外接收远程实习，已获入学录取或研究高度匹配者可另行联系。",
+      "profileFit": "stretch",
+      "matchNote": "Arduino 传感原型与边缘设备有交集，任务流程设计可帮助理解智能体应用。工程验证需要更深入的编程能力，还需安排半年左右的广州现场实习。",
+      "key": "香港科技大学广州陈煌栒课题组:科研实习生助理边缘ai与智能体工作流",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "本科科研实习（人机接触、传感与机器人交互）",
+      "institution": "复旦大学 · 徐文强 DrXs Lab",
+      "cities": [
+        "上海"
+      ],
+      "track": "hci",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "rolling",
+      "description": "研究人体运动、多模态传感与机器人安全交互。本科生可联系导师，以具体问题参与传感系统、仿真或真机实验。",
+      "eligibility": "常年申请，无固定截止日。需有编程能力、愿意做硬件实验；无需已有机器人背景。申请需说明方向、成绩排名、实习起止日和每周可投入时数，可附项目成果。",
+      "tags": [
+        "人机交互",
+        "传感原型",
+        "机器人",
+        "本科科研"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "复旦大学 DrXs Lab · 加入我们",
+        "url": "https://drxslab.github.io/join/",
+        "type": "official"
+      },
+      "application": "https://drxslab.github.io/join/",
+      "workMode": "unknown",
+      "workModeEvidence": "大部分课题需要接触实体机器人。仅部分计算课题可能允许远程，需按选题联系导师确定。",
+      "profileFit": "stretch",
+      "matchNote": "Arduino 灯光装置的传感调试过程与传感原型有关，但组内还重视编程、控制或机器人实验。申请前需确定可参与的工作及其现场要求。",
+      "key": "复旦大学徐文强drxslab:本科科研实习人机接触传感与机器人交互",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "AI 平台支撑项目实习生（模型工具界面与数据可视化）",
+      "institution": "浙江大学 · ZIP Lab",
+      "cities": [
+        "杭州"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "为 AI 研究平台开发模型训练、推理和部署界面，以及数据管理与可视化功能，参与维护科研人员实际使用的系统。",
+      "eligibility": "本科在读可申请，研究生优先。需有全栈开发基础，掌握 Node.js、Vue 和 Linux／Shell，并能使用 AI 辅助编程工具。投递写明技术栈、可实习时间与每周投入。",
+      "tags": [
+        "科研平台",
+        "数据可视化",
+        "全栈开发"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "浙江大学 ZIP Lab · 实习生公告",
+        "url": "https://ziplab.co/uploads/zip-lab-eng-intern.html",
+        "type": "official"
+      },
+      "application": "https://ziplab.co/uploads/zip-lab-eng-intern.html",
+      "workMode": "unknown",
+      "workModeEvidence": "课题组位于杭州，招聘页仅说明时间安排灵活，未注明远程许可或到岗方式。",
+      "profileFit": "stretch",
+      "matchNote": "网页原型和视觉设计有助于理解科研人员的界面需求。这个岗位需要实际编写前后端代码并维护平台，简历中的 AI 辅助原型不足以证明全栈能力。",
+      "key": "浙江大学ziplab:ai平台支撑项目实习生模型工具界面与数据可视化",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "模型运营与行业解决方案实习生（AI 视频模型评测）",
+      "institution": "快手 · 可灵 AI",
+      "cities": [
+        "北京"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "verify",
+      "description": "为视频生成模型设计场景测试，比较不同提示词与素材的输出，分析失败案例。整理客户反馈、制作流程和验收条件，参与行业方案验证。",
+      "eligibility": "文理科在校生均可，偏好2028年及以后毕业者及研究生。须实际用过 AI 图像或视频工具，能用 Excel 和 PPT 整理测试结果。平台标注每周5天、6个月。",
+      "tags": [
+        "AI 视频生成",
+        "模型评测",
+        "用户反馈"
+      ],
+      "published": null,
+      "deadline": "2026-12-30",
+      "source": {
+        "name": "实习僧 · 快手可灵 AI 岗位页",
+        "url": "https://www.shixiseng.com/intern/inn_vl1gzuy6dgzq?pcm=pc_SearchList",
+        "type": "third-party"
+      },
+      "application": "https://www.shixiseng.com/intern/inn_vl1gzuy6dgzq?pcm=pc_SearchList",
+      "workMode": "unknown",
+      "workModeEvidence": "列有北京海淀工作地址及每周投入，正文未明确要求现场办公，也未说明可远程。",
+      "profileFit": "possible",
+      "matchNote": "Midjourney 和视觉设计经历可用于比较提示词、画面一致性与失败样例，调研经历可支持反馈整理。还需准备视频模型测试记录、表格分析样例并确认半年投入。",
+      "key": "快手可灵ai:模型运营与行业解决方案实习生ai视频模型评测",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "本科科研项目实习（智能终端感知与多智能体通信）",
+      "institution": "南京大学 · 杨玉雯课题组",
+      "cities": [
+        "苏州"
+      ],
+      "track": "ai",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "verify",
+      "description": "参与智能终端的感知、计算与通信协同研究，课题也涉及多智能体通信。南京大学教师主页列导师办公地为苏州校区，招募信息支持远程参与。",
+      "eligibility": "面向本科生，要求有良好的 Python 或 C++ 编程能力。申请材料含简历、成绩单及英语成绩。创新比赛和论文经历为加分项。转载未列截止日，当前名额需向导师确认。",
+      "tags": [
+        "智能终端",
+        "多智能体",
+        "本科科研",
+        "远程"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "Offer岛 · 招募正文（南京大学教师页可核验团队）",
+        "url": "https://offerdao.ai/j/agent_y7oocio2tk1u9l",
+        "type": "third-party"
+      },
+      "application": "https://ise.nju.edu.cn/info/1521/3231.htm",
+      "workMode": "remote",
+      "workModeEvidence": "招募正文明确本科生可选远程或线下。线下具体地点需另约，教师办公地为苏州校区。",
+      "profileFit": "stretch",
+      "matchNote": "传感器交互装置与智能终端的硬件实践有交集。岗位核心是通信与系统研究，要求 Python 或 C++ 编程能力，当前作品尚不能证明能独立完成相应实验。",
+      "key": "南京大学杨玉雯课题组:本科科研项目实习智能终端感知与多智能体通信",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "用户体验设计师实习生（企业端用户研究与交互原型）",
+      "institution": "小米",
+      "cities": [
+        "北京"
+      ],
+      "track": "design",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "参与企业端产品的用户研究、信息架构和交互原型设计。协助可用性测试，整理研究结论，跟进设计迭代与组件库维护。",
+      "eligibility": "接受设计、心理、人机交互等专业本科或研究生。要求熟练使用至少一种设计工具，例如 Figma 或 Sketch。必须提交展示设计过程的作品集，课程项目和参赛作品均可。",
+      "tags": [
+        "用户体验",
+        "可用性测试",
+        "交互原型"
+      ],
+      "published": "2025-09-23",
+      "deadline": null,
+      "source": {
+        "name": "小米 · 官方实习生招聘",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7553107909829298441/detail",
+        "type": "official"
+      },
+      "application": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7553107909829298441/detail",
+      "workMode": "unknown",
+      "workModeEvidence": "官方岗位列北京，正文未说明是否必须到场或支持远程。",
+      "profileFit": "possible",
+      "matchNote": "数字展陈项目的观察、用户画像和旅程图可支撑用户研究，AI 辅助网页原型可补充界面迭代。需用作品集展示从研究到原型的全过程，并证明熟练使用至少一种设计工具。",
+      "key": "小米:用户体验设计师实习生企业端用户研究与交互原型",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
+      "title": "大装置 AI 产品原型开发实习生（智能体工作流与评测）",
+      "institution": "商汤科技",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "conditional",
+      "status": "open",
+      "description": "开发模型与智能体原型，验证应用可行性，调优检索增强生成流程。需编写自动化评测脚本并跟进 API 对接、推理成本和延迟。",
+      "eligibility": "面向计算机、人工智能等相关专业的本科高年级或硕士。须熟练使用 Python，会用 Streamlit 或 Gradio 做原型，熟悉 Git、Linux 和大模型应用框架。",
+      "tags": [
+        "AI产品原型",
+        "智能体",
+        "模型评测"
+      ],
+      "published": "2026-07-07",
+      "deadline": null,
+      "source": {
+        "name": "商汤科技 · 官方校园招聘",
+        "url": "https://hr-jobs.sensetime.com/edu/position/7659706804553599270/detail",
+        "type": "official"
+      },
+      "application": "https://hr-jobs.sensetime.com/edu/position/7659706804553599270/detail",
+      "workMode": "unknown",
+      "workModeEvidence": "官方列上海、北京两个招聘城市，正文未说明办公方式。",
+      "profileFit": "stretch",
+      "matchNote": "AI 辅助网页原型可展示产品想法与交互流程。主要门槛是用 Python 独立实现模型调用、RAG 和自动评测，现有作品尚缺这类工程证据；相关专业资格也需确认。",
+      "key": "商汤科技:大装置ai产品原型开发实习生智能体工作流与评测",
+      "firstSeen": "2026-12-09",
+      "checkedAt": "2026-12-09T00:05:48.750Z"
+    },
+    {
       "title": "交互设计实习生（AI 社交产品，可远程）",
       "institution": "Tick Design",
       "cities": [
@@ -248,9 +720,9 @@
       "track": "ai",
       "kind": "applied",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "closed",
       "description": "根据用户需求设计 AI 搜索产品，优化提示词，评估模型输出，并整理用户反馈。两条同名公告的核心职责相同，此处保留 11 月发布的职位。",
-      "eligibility": "本科及以上，2027 年或之后毕业。要求有 AI 或大模型产品实习、提示词调优及大模型评测经验，能熟练使用 AI 编程工具。RAG 构建经验优先；当前名额待确认。",
+      "eligibility": "本科及以上，2027 年或之后毕业。要求有 AI 或大模型产品实习、提示词调优及大模型评测经验，能熟练使用 AI 编程工具。RAG 构建经验优先。官方实习招聘渠道已下线此职位。",
       "tags": [
         "AI 搜索",
         "提示词评测",
@@ -270,7 +742,7 @@
       "matchNote": "AI 网页原型与用户观察可对应需求设计，但尚需证明既往 AI 产品实习、搜索提示词优化和大模型评测经验；普通生图经历不足以覆盖这些要求。",
       "key": "小米:产品经理实习生ai搜索与大模型评测",
       "firstSeen": "2026-12-07",
-      "checkedAt": "2026-12-07T00:12:48.326Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "AI 社交产品实习生（产品与交互设计）",
@@ -349,7 +821,7 @@
       "track": "ai",
       "kind": "research",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "open",
       "description": "训练和评测可控视频扩散模型，做条件控制、消融和对比实验，并接入多视角交互式视频世界模型。",
       "eligibility": "接受本科及硕士，计算机、人工智能或数学等相关专业优先。须熟练 Python、掌握 PyTorch 等框架并能修改开源模型，阅读英文论文。周期 3–6 个月，每周 20–30 小时。",
       "tags": [
@@ -372,7 +844,7 @@
       "matchNote": "生成图像经历可帮助观察视觉一致性，核心工作则要求真实的模型训练、代码复现和实验分析。相关技术证据与可赴沪时间均需核对。",
       "key": "上海创智学院:视频生成与扩散模型科研实习生",
       "firstSeen": "2026-12-07",
-      "checkedAt": "2026-12-07T00:12:48.326Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "本科访问科研（人机交互与双向人机对齐，可远程）",
@@ -726,7 +1198,7 @@
       "audience": "undergraduate",
       "status": "open",
       "description": "依据原始财报或业绩会材料核验 AI 输出，整理错误，构建可复用的 AI 研究流程，并与学生分析师做测试、收集反馈。",
-      "eligibility": "面向各年级，香港科技大学学生优先。偏好金融、会计或经济学背景，须能读公司年报。无薪，8 周，每周约 10–20 小时，需每周在港科大会面至少一次。",
+      "eligibility": "官网将项目面向在港学生，年级不限，香港科技大学学生优先。偏好金融、会计或经济学背景，需能阅读公司年报。无薪，8周、每周约10–20小时，至少每周到港科大会面一次。",
       "tags": [
         "AI 评测",
         "用户测试",
@@ -747,7 +1219,7 @@
       "matchNote": "用户测试和反馈整理与展陈调研接近，但核对财报是核心职责，需补足行业知识；还需能够每周在香港现场参加会议。",
       "key": "avanisai:ai研究分析实习生投研工具核验与用户测试",
       "firstSeen": "2026-12-06",
-      "checkedAt": "2026-12-06T00:13:54.287Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "战略实习生（用户研究）",
@@ -860,7 +1332,7 @@
       "track": "design",
       "kind": "applied",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "open",
       "description": "组织手机使用热体验调研，协助招募受访者、准备设备、记录活动，将问卷和体验数据整理成图表及改进建议。已核对小米职位正文，实际名额待团队确认。",
       "eligibility": "本科及以上在校生；相关专业和问卷、用研或活动组织经历优先。须在工作日稳定到岗，公告未规定每周具体天数。",
       "tags": [
@@ -883,7 +1355,7 @@
       "matchNote": "博物馆数字展陈中的现场观察、问卷和可视化可对应这份工作的三个环节。可用一页案例展示如何从体验记录提炼改进建议，并说明工作日能到场的时段。",
       "key": "小米:热体验活动管理与调研分析实习生手机用户研究",
       "firstSeen": "2026-12-06",
-      "checkedAt": "2026-12-06T00:13:54.287Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "AI 创意设计实习生（AI 产品与科研成果可视化）",
@@ -1732,7 +2204,7 @@
       "track": "ai",
       "kind": "applied",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "closed",
       "description": "协助智能体服务平台整理用户反馈、对照竞品体验、绘制简单原型，并跟进功能验收。招聘页仍有投递入口，平台所列截止日为12月8日。",
       "eligibility": "在读本科或研究生，专业不限，设计相关优先。每周到岗4–6天，能连续实习3个月以上者优先。需能清晰写需求文档，入职要签实习协议并核验学籍。",
       "tags": [
@@ -1754,7 +2226,7 @@
       "matchNote": "网页交互原型和数字展陈用户旅程可以对应需求整理、界面流程和验证。最需要先确认的是学期内每周能否到上海4–6天。",
       "key": "上海管产信息科技有限公司agenti:产品助理实习生智能体方向",
       "firstSeen": "2026-12-03",
-      "checkedAt": "2026-12-03T00:19:42.042Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "科研实习生（虚拟现实教育应用，岗位 B）",
@@ -1935,7 +2407,7 @@
       "track": "ai",
       "kind": "research",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "open",
       "description": "整理灵巧手操作、运动重定向与强化学习论文和开源项目，维护仿真训练环境，参与SPIDER-H物理重定向与DexMachina方案对照实验、结果分析和研究汇报。官方招聘搜索索引正文可读，动态详情未返回可读正文，当前名额需确认，未列截止日。",
       "eligibility": "招本科及硕士，计算机、AI、自动化、机器人、数学等背景优先；需机器学习基础、Python编程、Linux及Git，能读英文技术论文。PyTorch、强化学习及机器人仿真经验优先；不要求已有正式科研成果。3–6个月、每周20–30小时。",
       "tags": [
@@ -1958,7 +2430,7 @@
       "matchNote": "Arduino与传感器交互装置提供硬件实践交集，核心任务仍是算法复现、仿真和强化学习。简历缺Python、Linux/Git及机器学习证据，也需英文论文阅读能力；混合办公不能按全程远程申请，目前不列优先。",
       "key": "上海创智学院:具身智能科研实习生灵巧手重定向与强化学习",
       "firstSeen": "2026-12-02",
-      "checkedAt": "2026-12-02T00:06:09.857Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "远程科研实习生（人工智能与金融）",
@@ -2277,7 +2749,7 @@
       "track": "hci",
       "kind": "applied",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "open",
       "description": "参与机器人的动作、表情、对话和灯光等反馈设计，把场景和触发规则做成可测试的原型，并跟进真机迭代。企业招聘页的检索正文可核对职责与资格，动态投递页的当前名额需确认。",
       "eligibility": "2027届或以后毕业的本科或硕士在读，动画、数字媒体、工业设计、交互设计等相关专业。需熟练使用至少一种动画、动效或3D工具，理解角色动作，附作品集。每周至少到岗4天，连续3个月以上。",
       "tags": [
@@ -2301,7 +2773,7 @@
       "matchNote": "声控灯光装置可以直接展示输入、触发、反馈和迭代，Arduino 原型与用户研究也在加分项内。需用作品证明自己熟练使用至少一种动效或3D工具，并确认上海到岗安排。",
       "key": "智元机器人innovationhub:机器人行为表现设计实习生前瞻体验创新方向",
       "firstSeen": "2026-12-02",
-      "checkedAt": "2026-12-02T06:41:54.680Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "UX/UI 设计实习生（可穿戴产品 App）",
@@ -2482,7 +2954,7 @@
       "track": "hci",
       "kind": "applied",
       "audience": "conditional",
-      "status": "verify",
+      "status": "open",
       "description": "开展AR眼镜人因与佩戴体验测试，准备测试条件、现场执行和数据记录；参与头面测量、3D扫描与标注数据库，将测试和用户反馈转为研究结论，撰写中英文方案、记录与SOP。官方正文检索可读，动态详情页当前余缺需确认，未公布截止日。",
       "eligibility": "本科及以上学历，工业设计、HCI、UX、人因、心理或可穿戴硬件等专业优先，在读接收范围需确认。至少3个月、每周4–5天。需动手测量、统计分析和软件基础、良好英文读写；Python／R／可视化工具更佳，相关研究验证经历优先。",
       "tags": [
@@ -2505,7 +2977,7 @@
       "matchNote": "传感器装置调试、数字展陈观察和问卷分析可支持实验准备、体验反馈与记录；尚需人体测量／3D扫描、统计分析和英文技术阅读的作品证据。Python／R是更佳项，不能写成硬性必需；先确认本科在读资格与北京出勤。",
       "key": "xreal:人因数据实习生ar眼镜佩戴体验",
       "firstSeen": "2026-11-30",
-      "checkedAt": "2026-11-30T00:00:25.461Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "用户体验设计实习生（智能眼镜）",
@@ -2516,7 +2988,7 @@
       "track": "hci",
       "kind": "applied",
       "audience": "conditional",
-      "status": "verify",
+      "status": "open",
       "description": "参与智能眼镜配套产品的交互与UI设计，梳理信息架构、交互流程，独立输出Figma设计稿、维护设计规范与资产，并跟进研发还原验收。官方招聘正文检索可读，详情为动态页面，当前余缺仍需确认。",
       "eligibility": "本科及以上学历，工业设计、交互、视觉传达、数字媒体等专业优先；本科在读接收范围需确认。必须熟练Figma，并具备组件化及自动布局基础；至少3个月。相关项目或大厂实习加分，未公布截止日与每周出勤。",
       "tags": [
@@ -2539,7 +3011,7 @@
       "matchNote": "传感器交互装置、网页原型、用户旅程及视觉表达与新型交互体验任务有交集。Figma组件化与自动布局是硬性要求，现有简历尚无充分证据；需补可运行原型和规范化界面案例，确认本科在读资格与出勤。",
       "key": "雷鸟创新:用户体验设计实习生智能眼镜",
       "firstSeen": "2026-11-29",
-      "checkedAt": "2026-11-29T00:06:20.383Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "强化学习算法科研实习生（外骨骼控制）",
@@ -2550,7 +3022,7 @@
       "track": "ai",
       "kind": "research",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "open",
       "description": "编写智能控制算法并进行强化学习仿真，通过外骨骼穿戴实验验证控制效果、评估机器人性能。官方正文明确接收本科与硕士，采用线上线下结合；动态详情页当前余缺需确认，未公布截止日。",
       "eligibility": "控制、电子、计算机、机械、生物医学、数学或统计等背景；需高数、线代基础，熟练Python或C/C++及数据结构算法，了解机器学习等方法。需英文技术阅读能力；不要求正式科研成果。3–6个月、每周预计10–20小时。",
       "tags": [
@@ -2573,7 +3045,7 @@
       "matchNote": "Arduino、传感器装置调试与硬件实践有部分交集，但核心是算法编写与强化学习仿真。现有简历缺熟练Python／C++、算法和相关数理课程证据，也需补英文技术阅读能力；专业范围及线下地点安排需确认，不作为当前优先。",
       "key": "上海创智学院:强化学习算法科研实习生外骨骼控制",
       "firstSeen": "2026-11-29",
-      "checkedAt": "2026-11-29T00:06:20.383Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "AI 产品经理助理（Agent评测与流程设计）",
@@ -2858,7 +3330,7 @@
       "track": "design",
       "kind": "applied",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "open",
       "description": "围绕智能影像产品开展消费者洞察、市场与竞品资料分析、专家访谈和报告，参与定性访谈、问卷分析及产品改进建议。官方招聘页可检索正文，未注明截止日；实际名额需确认。",
       "eligibility": "本科及以上在读；至少一段市场洞察咨询、用户研究或行业研究公司实习经历，至少一份相关研究项目。要求SPSS、报告制作及至少一门外语工作能力；出勤频次、周期及办公安排未注明。",
       "tags": [
@@ -2875,14 +3347,14 @@
         "url": "https://arashivision.jobs.feishu.cn/campus/position/7678648649102641444/detail",
         "type": "official"
       },
-      "application": null,
+      "application": "https://arashivision.jobs.feishu.cn/campus/position/7678648649102641444/detail",
       "workMode": "unknown",
       "workModeEvidence": "官方页列岗位城市南京，正文未明确远程许可或现场到岗安排；不采用第三方推测的办公地址及方式。",
       "profileFit": "stretch",
       "matchNote": "博物馆数字展陈调研与用户观察可展示研究方法和报告组织；但相关公司实习经历、SPSS及外语工作能力为明确门槛，现有简历尚缺对应证据，不宜列为当前优先投递。",
       "key": "影石创新科技股份有限公司:南京实习基地cmi市场研究实习生",
       "firstSeen": "2026-11-24",
-      "checkedAt": "2026-11-24T00:00:17.806Z"
+      "checkedAt": "2026-12-09T00:05:48.750Z"
     },
     {
       "title": "智能体与大模型方向研究实习生",
@@ -4388,8 +4860,8 @@
     }
   ],
   "latest": {
-    "day": "2026-12-07",
-    "checkedAt": "2026-12-07T00:12:48.326Z",
-    "note": "12月7日新增11项：线上2项、线下3项、混合1项、方式待确认5项。Tick Design 的 AI 社交交互岗明确支持远程，需 Figma 和作品集；浙大 ICI 招设计类本科实习生，办公方式未注明。得物两项上海现场岗仅限2028届。复核上海管产12月8日、智萌纪元12月10日及元狲12月11日的投递入口。"
+    "day": "2026-12-09",
+    "checkedAt": "2026-12-09T00:05:48.750Z",
+    "note": "12月9日新增14项（线上3、线下1、方式待确认10），更新11项。福耀科技大学接受外校本科生远程做可穿戴感知科研，建议持续半年以上。8项官方投递入口已确认开放；上海管产智能体产品助理和小米南京AI搜索岗已下线。苏州智萌纪元UI岗12月10日截止，仅优秀者可远程。补充Avanis在港学生条件。北大图形与交互实验室原公告暂未能复核。"
   }
 }
