@@ -1,6 +1,304 @@
 {
   "opportunities": [
     {
+      "title": "AI 图片模型产品实习生（AIGC 生图）",
+      "institution": "快手",
+      "cities": [
+        "北京"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "verify",
+      "description": "参与生图工具的需求梳理和原型设计，从构图、光影与风格一致性评估生成结果，协助整理和质检训练图片，把发现的问题反馈给模型团队。",
+      "eligibility": "本科及以上在读，艺术、设计、摄影或数字媒体等专业优先，优先考虑 2028 届。需要经常使用 AI 生图工具。有至少 3 个月时间者优先，作品集可选。",
+      "tags": [
+        "AI 生图",
+        "模型效果评估",
+        "产品原型"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "职先机 · 快手招聘公告转载",
+        "url": "https://jobs.ultraai.site/jobs/kuaishou_trainee/30910",
+        "type": "third-party"
+      },
+      "application": "https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/30910",
+      "workMode": "unknown",
+      "workModeEvidence": "岗位页列北京，正文未说明是否需要到场或能否远程。",
+      "profileFit": "strong",
+      "matchNote": "Midjourney 创作和 AI 辅助网页原型能分别展示对画面质量的判断和产品设计过程。可选一组生成图，对比提示词修改前后的构图与风格；另需确认名额和办公方式。",
+      "key": "快手:ai图片模型产品实习生aigc生图",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "AIGC 效果设计实习生（图像与视频模型评测）",
+      "institution": "快手 · 可灵 AI",
+      "cities": [
+        "北京"
+      ],
+      "track": "design",
+      "kind": "applied",
+      "audience": "conditional",
+      "status": "verify",
+      "description": "为可灵的生图和视频模型制定视觉效果标准，整理风格、提示词和参考案例，验证构图失控、风格不统一等问题，与产品及算法团队迭代。",
+      "eligibility": "优先考虑 2027 或 2028 年毕业的艺术类学生。须附设计或 AI 作品集，展示复杂提示词、参数调节和视觉素材整理能力。独立训练风格模型、搭建 ComfyUI 工作流是加分项。",
+      "tags": [
+        "生成式设计",
+        "模型评测",
+        "作品集"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "职先机 · 快手招聘公告转载",
+        "url": "https://jobs.ultraai.site/jobs/kuaishou_trainee/33496",
+        "type": "third-party"
+      },
+      "application": "https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/33496",
+      "workMode": "unknown",
+      "workModeEvidence": "岗位页列北京，正文没有说明出勤地点或远程安排。",
+      "profileFit": "possible",
+      "matchNote": "Photoshop 和 Midjourney 项目可展示对色彩、构图的一致性判断。投递前需用作品集证明能独立调提示词和参数，并用对照样例定位模型问题。",
+      "key": "快手可灵ai:aigc效果设计实习生图像与视频模型评测",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "人因研究实习生（AI 产品体验）",
+      "institution": "字节跳动 · AI 创新业务",
+      "cities": [
+        "北京"
+      ],
+      "track": "hci",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "围绕 AI 产品的舒适度、易用性与用户对智能行为的感知提出研究问题。参与文献梳理、人因实验设计与仿真、数据采集和统计建模，向设计团队提出改进建议。",
+      "eligibility": "本科及以上在读，心理学、人因工程、工业工程、人机交互等专业优先。须熟悉实验设计与数据分析，有相关项目经验，能连续实习至少 3 个月。",
+      "tags": [
+        "人因实验",
+        "用户研究",
+        "AI 产品"
+      ],
+      "published": "2026-12-10",
+      "deadline": null,
+      "source": {
+        "name": "字节跳动校园招聘",
+        "url": "https://jobs.bytedance.com/campus/position/7717504957934717189/detail",
+        "type": "official"
+      },
+      "application": "https://jobs.bytedance.com/campus/position/7717504957934717189/detail",
+      "workMode": "unknown",
+      "workModeEvidence": "官方职位列北京，正文给出实习周期，未说明线上或到岗安排。",
+      "profileFit": "possible",
+      "matchNote": "数字展陈的观察、问卷和用户旅程可以展示怎样从用户行为提出问题。岗位还要求设计人因实验并做统计分析，需要用实际分析过程说明这部分能力。",
+      "key": "字节跳动ai创新业务:人因研究实习生ai产品体验",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "AI 产品实习生（视频创作与 AIGC）",
+      "institution": "美图公司",
+      "cities": [
+        "深圳"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "unknown",
+      "status": "open",
+      "description": "为面向海外用户的视频创作工具做访谈与竞品分析，撰写需求文档，参与制定模型的目标效果、收集训练样本和验收输出。",
+      "eligibility": "公告未列学历和届别。要求能用英语流畅访谈海外用户、完成书面沟通，并具备数据分析能力。能持续实习 4 个月以上者优先。",
+      "tags": [
+        "视频创作",
+        "生成式 AI",
+        "用户访谈"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "美图官方招聘",
+        "url": "https://hr.meitu.com/en/jobIntern/c466c0c2-4d0d-47a9-9ab0-52dcc5f6ec31",
+        "type": "official"
+      },
+      "application": "https://hr.meitu.com/en/jobIntern/c466c0c2-4d0d-47a9-9ab0-52dcc5f6ec31",
+      "workMode": "unknown",
+      "workModeEvidence": "公告只列深圳，未说明远程、混合或现场安排。",
+      "profileFit": "possible",
+      "matchNote": "生成式视觉项目和数字展陈的用户观察可用来说明如何评价 AIGC 功能、核对用户需求。主要门槛是独立用英语完成访谈及分析海外用户反馈。",
+      "key": "美图公司:ai产品实习生视频创作与aigc",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "科研助理／访问学生（XR 交互，可申请有条件远程项目）",
+      "institution": "香港大学 · Situated Reality Lab",
+      "cities": [
+        "香港"
+      ],
+      "track": "hci",
+      "kind": "ra",
+      "audience": "conditional",
+      "status": "open",
+      "description": "围绕 XR、智能眼镜和多模态人机交互开展原型研究与评估。研究助理与访问学生可通过实验室表单并发邮件说明项目经验、可参与时间和资助情况。",
+      "eligibility": "通常至少 3 个月。有 HCI 实验室经历或导师推荐者可商议远程。实验室欢迎获本校资助的访问学生；需签证的 RA 无薪。有薪兼职名额限港大学生或香港本地人士。",
+      "tags": [
+        "XR",
+        "交互原型",
+        "有条件远程"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "香港大学 Situated Reality Lab 招募页",
+        "url": "https://www.situated-reality.org/join-us/",
+        "type": "official"
+      },
+      "application": "https://www.situated-reality.org/join-us/",
+      "workMode": "remote",
+      "workModeEvidence": "实验室明确可为已在 HCI 实验室学习的学生，或有导师推荐的学生，考虑远程项目。能否远程由课题组个别确认。",
+      "profileFit": "stretch",
+      "matchNote": "传感器灯光装置与展陈观察可展示交互原型和用户评估能力。实验室看重编程和 Unity/C# 的端到端实现；如走远程路径，还需核实实验室经历或取得导师推荐。",
+      "key": "香港大学situatedrealitylab:科研助理访问学生xr交互可申请有条件远程项目",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "科研实习生（VR／AR 眼动与人体行为建模）",
+      "institution": "香港科技大学（广州）· HAI Lab",
+      "cities": [
+        "广州"
+      ],
+      "track": "hci",
+      "kind": "research",
+      "audience": "unknown",
+      "status": "open",
+      "description": "围绕 VR／AR 的眼动追踪、人体运动及具身交互研究人类行为。申请人可提交本人完成的原型、示意图或演示视频。",
+      "eligibility": "招收科研实习生，未注明本科年级。强调编程、独立研究和流畅英语，Python、PyTorch 或 CUDA 经验加分。简历、研究兴趣说明及非正式成绩单须合成一份 PDF。",
+      "tags": [
+        "XR",
+        "眼动追踪",
+        "行为建模"
+      ],
+      "published": null,
+      "deadline": null,
+      "source": {
+        "name": "港科大（广州）HAI Lab 招募页",
+        "url": "https://hailab.net.cn/join_us",
+        "type": "official"
+      },
+      "application": "https://hailab.net.cn/join_us",
+      "workMode": "unknown",
+      "workModeEvidence": "实验室在广州南沙列有办公地址和 VR 设备，招募正文未说明是否需要到场或允许远程。",
+      "profileFit": "stretch",
+      "matchNote": "灯光交互原型和现场观察有助于解释对人机行为的兴趣。主要任务要求扎实编程和行为建模，Arduino 项目仍需补充可复现的算法或分析证据。",
+      "key": "香港科技大学广州hailab:科研实习生vrar眼动与人体行为建模",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "机器人控制算法科研实习生（机械臂与灵巧手的力反馈）",
+      "institution": "上海创智学院",
+      "cities": [
+        "上海"
+      ],
+      "track": "ai",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "为机械臂或灵巧手设计物理反馈控制算法，训练和比较控制模型，评估轨迹跟踪、力反馈和扰动恢复表现。",
+      "eligibility": "接受本科生，控制、机械、计算机等相关专业优先。需掌握高数、线性代数和 Python，能阅读英文论文。线上线下结合 3–6 个月，每周 20–30 小时。",
+      "tags": [
+        "具身智能",
+        "力反馈",
+        "控制算法"
+      ],
+      "published": "2026-09-12",
+      "deadline": null,
+      "source": {
+        "name": "上海创智学院校园招聘",
+        "url": "https://sii-czxy.jobs.feishu.cn/campus/m/position/7684533820464531738/detail",
+        "type": "official"
+      },
+      "application": "https://sii-czxy.jobs.feishu.cn/campus/m/position/7684533820464531738/detail",
+      "workMode": "hybrid",
+      "workModeEvidence": "正文明确线上线下结合，持续 3–6 个月，每周预计 20–30 小时；线下地址与到场频次需向学院确认。",
+      "profileFit": "stretch",
+      "matchNote": "传感器与灯光装置可展示对反馈回路的认识。该岗需要用 Python 建模和验证机器人控制算法，单个装置原型与核心要求仍有距离。",
+      "key": "上海创智学院:机器人控制算法科研实习生机械臂与灵巧手的力反馈",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "集群智能算法科研实习生（多机器人感知与协同仿真）",
+      "institution": "上海创智学院",
+      "cities": [
+        "上海"
+      ],
+      "track": "ai",
+      "kind": "research",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "设计多机器人局部感知、避障、编队与任务分配算法，做协同仿真和实验评测，并探索算法在实体机器人上的表现。",
+      "eligibility": "接受本科生，计算机、机器人、数学等相关专业优先。须有 Python、数据结构、线性代数和概率统计基础，了解机器人或多智能体等至少一个方向。混合实习 3–6 个月，每周 20–30 小时。",
+      "tags": [
+        "多智能体",
+        "机器人仿真",
+        "群体交互"
+      ],
+      "published": "2026-09-12",
+      "deadline": null,
+      "source": {
+        "name": "上海创智学院校园招聘",
+        "url": "https://sii-czxy.jobs.feishu.cn/campus/m/position/7684550060638374163/detail",
+        "type": "official"
+      },
+      "application": "https://sii-czxy.jobs.feishu.cn/campus/m/position/7684550060638374163/detail",
+      "workMode": "hybrid",
+      "workModeEvidence": "正文明确线上线下结合，持续 3–6 个月，每周预计 20–30 小时；线下地址与到场频次需向学院确认。",
+      "profileFit": "stretch",
+      "matchNote": "Arduino 项目能说明传感和反馈经验；岗位的主要交付是多机器人算法、仿真代码与实验，需要另有 Python 和多智能体项目支撑。",
+      "key": "上海创智学院:集群智能算法科研实习生多机器人感知与协同仿真",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
+      "title": "AI Agent 策略产品实习生（创作工作流与模型评测）",
+      "institution": "字节跳动 · 抖音",
+      "cities": [
+        "北京",
+        "深圳"
+      ],
+      "track": "ai",
+      "kind": "applied",
+      "audience": "undergraduate",
+      "status": "open",
+      "description": "面向抖音增长营销与广告投放场景，用 AI 工作流生成、筛选和优化广告创意，验证多模态模型与 Agent 的效果，并把结果交给算法、工程和设计团队迭代。",
+      "eligibility": "本科及以上在读，计算机或软件工程等专业优先，日常实习至少 3 个月。须理解 Agent 工具调用、记忆和反馈机制，能编排复杂的多步骤工作流；有 AI 作品集者优先。",
+      "tags": [
+        "智能体",
+        "创意生成",
+        "工作流评测"
+      ],
+      "published": "2026-11-25",
+      "deadline": null,
+      "source": {
+        "name": "字节跳动校园招聘",
+        "url": "https://jobs.bytedance.com/campus/position/7712064329976088837/detail",
+        "type": "official"
+      },
+      "application": "https://jobs.bytedance.com/campus/position/7712064329976088837/detail",
+      "workMode": "unknown",
+      "workModeEvidence": "官方列北京、深圳，正文未注明远程、混合或必须到场。",
+      "profileFit": "stretch",
+      "matchNote": "AI 辅助网页原型和图像生成经历能说明创作场景。还需要实际作品证明会编排多步 Agent、评测输出并处理失败；现有原型不能直接证明这项能力。",
+      "key": "字节跳动抖音:aiagent策略产品实习生创作工作流与模型评测",
+      "firstSeen": "2026-12-11",
+      "checkedAt": "2026-12-11T00:10:44.463Z"
+    },
+    {
       "title": "跨校科研实习（信息可视化、交互设计与用户信息行为）",
       "institution": "北京大学－字节跳动数字人文开放实验室",
       "cities": [
@@ -4208,7 +4506,7 @@
       "track": "design",
       "kind": "applied",
       "audience": "undergraduate",
-      "status": "verify",
+      "status": "closed",
       "description": "参与 App 和 Web 界面、交互原型与体验优化，和产品、研发共同迭代方案。",
       "eligibility": "需有 App 或 Web UI 设计经验，熟练使用 Figma、Photoshop 并附作品集。平台标注每周 5 天、3 个月；远程资格需面谈确认。",
       "tags": [
@@ -4230,7 +4528,7 @@
       "matchNote": "网页交互原型、Photoshop 与视觉设计经历可对应任务。主要待补证据是 Figma 熟练程度和完整 UI 案例。",
       "key": "智萌纪元:ui设计实习生",
       "firstSeen": "2026-11-18",
-      "checkedAt": "2026-11-18T00:09:45.763Z"
+      "checkedAt": "2026-12-11T00:10:44.463Z"
     },
     {
       "title": "设计实习生",
@@ -5260,8 +5558,8 @@
     }
   ],
   "latest": {
-    "day": "2026-12-10",
-    "checkedAt": "2026-12-10T00:09:51.416Z",
-    "note": "12月10日新增12项（线上2、线下3、混合1、方式待确认6）。Tick Design远程交互岗现列2027年1月7日截止。苏州智萌纪元今日截止，优秀者可远程；杭州元狲12月11日截止，须每周到岗至少3天。厦门市人工智能创新中心每周至少3天到岗，其余可远程。清华交通科学实验室接受本科生远程科研，需建模基础。北大图形与交互实验室原公告暂未能复核。"
+    "day": "2026-12-11",
+    "checkedAt": "2026-12-11T00:10:44.463Z",
+    "note": "12月11日新增9项：香港大学 SiR 有条件远程1项，上海创智学院混合2项，办公方式待确认6项。快手生图产品岗优先2028届艺术设计学生，名额待核实。苏州智萌纪元 UI 岗已于12月10日截止；杭州元狲 AI 视觉／交互岗今日截止。北大图形与交互实验室原公告本次未能复核。"
   }
 }
